@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Case of the Missing Styles</title>
+    <style>
+        /* STUDENT INSTRUCTIONS: 
+           This is where you write your CSS. 
+           Try changing the background-color of the body, 
+           styling the #main-title ID, or giving the .fact-card 
+           class a border and some padding! 
+        */
+
+        body {
+            font-family: sans-serif; /* A starting point */
+            line-height: 1.6;
+            margin: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header id="main-header">
+        <h1 id="main-title">Sherlock Holmes</h1>
+        <p class="subtitle">The World's Only Consulting Detective</p>
+    </header>
+
+    <main>
+        <section id="bio">
+            <h2>About the Detective</h2>
+            <p>Based at <strong>221B Baker Street</strong>, Sherlock Holmes is famous for his logical reasoning and use of forensic science to solve difficult crimes.</p>
+        </section>
+
+        <section id="characteristics">
+            <h2>Key Traits</h2>
+            <ul>
+                <li class="trait">Master of Disguise</li>
+                <li class="trait">Violin Player</li>
+                <li class="trait">Expert Boxer</li>
+            </ul>
+        </section>
+
+        <section><img id="sherlockPic" src="https://upload.wikimedia.org/wikipedia/commons/9/97/Sherlock_Holmes_statue%2C_Edinburgh.jpg" alt=""></section>
+
+        <section id="gallery">
+            <h2>Famous Items</h2>
+            <div class="item-container">
+                <div class="fact-card">
+                    <h3>The Magnifying Glass</h3>
+                    <p>Used for spotting the tiniest clues at a crime scene.</p>
+                </div>
+                <div class="fact-card">
+                    <h3>The Deerstalker Hat</h3>
+                    <p>His iconic headwear (though rarely mentioned in the books!).</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="page-footer">
+        <p>Elementary, my dear student.</p>
+    </footer>
+
+</body>
+</html>
